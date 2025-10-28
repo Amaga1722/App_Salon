@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme{
+
+  --color-app-dark: #0f172a;
+  --color-vtd-primary: theme(colors.blue.600);
+  --text-white: white;
+
+
+}
+
+
+
